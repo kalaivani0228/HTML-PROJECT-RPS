@@ -1,0 +1,12 @@
+/* Media queries only */
+@media (max-width: 520px) {
+  .hand { font-size: 3rem; width: 80px; height: 80px; }
+  .count { font-size: 1rem; min-width: 90px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hand.shake-me, .hand.shake-ai, .hand.pop, .trophy, .card, .banner.win, .scoreboard strong.pulse { animation: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hand.idle, .emo.wave, .emo.bot { animation: none; }
+}
+@media (max-width: 520px) { .choices.five { grid-template-columns: repeat(3, 1fr); } }

@@ -1,0 +1,28 @@
+{
+  "_note": "Sample of the saved data shape. The game does not load this file.",
+  "rps:stats": {
+    "games": 12,
+    "wins": 6,
+    "losses": 4,
+    "draws": 2,
+    "streak": 3,
+    "best": 5,
+    "moves": {
+      "rock": 5,
+      "paper": 4,
+      "scissors": 3
+    },
+    "lastSequence": [
+      "rock",
+      "rock",
+      "scissors"
+    ]
+  },
+  "rps:player": {
+    "name": "Arjun",
+    "difficulty": "hard",
+    "bestOf": 5,
+    "sound": true,
+    "variant": "classic"
+  }
+}

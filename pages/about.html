@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How the AI works - Rock Paper Scissors</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <link rel="icon" href="../assets/icons/favicon.svg" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>✊ ✋ ✌️ Rock Paper Scissors</h1>
+    <nav><a class="nav-btn" href="../index.html">Back to game</a></nav>
+  </header>
+  <main>
+    <!-- AI EXPLAINER -->
+    <section class="card" id="about">
+      <h2>How the AI works</h2>
+      <h3>Difficulty levels</h3>
+      <p><b>Easy:</b> picks a random move.</p>
+      <p><b>Medium:</b> 70% random. 30% of the time it plays a move that beats your most frequent move.</p>
+      <p><b>Hard:</b> predicts your next move from your history.</p>
+      <h3>Hard mode, step by step</h3>
+      <ol>
+        <li>With fewer than 3 moves recorded, it guesses randomly.</li>
+        <li>It takes your last 3 moves and searches your history for the same sequence.</li>
+        <li>It counts what you played right after that sequence.</li>
+        <li>It plays a move that beats your most common follow-up.</li>
+        <li>If the sequence is new, it tries the last 2 moves, then the last 1, then your most frequent move.</li>
+      </ol>
+      <p><b>Example:</b> if you usually play Paper after Rock, Rock, Rock, the AI plays Scissors.</p>
+      <h3>Tournament opponents</h3>
+      <p><b>Rocky</b> plays Rock most of the time. <b>Mirror</b> plays a move that beats your last move. <b>Oracle</b> uses the Hard mode method. Win 2 of the 3 matches to be champion.</p>
+      <h3>Lizard-Spock rules</h3>
+      <ul>
+        <li>Rock beats Scissors and Lizard</li>
+        <li>Paper beats Rock and Spock</li>
+        <li>Scissors beats Paper and Lizard</li>
+        <li>Lizard beats Spock and Paper</li>
+        <li>Spock beats Scissors and Rock</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

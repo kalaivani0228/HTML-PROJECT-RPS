@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" />
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="srAnnounce" class="sr-only" role="status" aria-live="assertive"></div>
+  <header class="topbar">
+    <h1>✊ ✋ ✌️ Rock Paper Scissors</h1>
+    <nav>
+      <button id="navPlay" class="nav-btn active">Play</button>
+      <button id="navStats" class="nav-btn">Stats</button>
+      <a class="nav-btn" href="pages/about.html" target="_blank" rel="noopener">How AI works</a>
+      <button id="soundBtn" class="nav-btn" aria-pressed="true" title="Toggle sound">🔊 Sound &amp; Voice: On</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SETUP -->
+    <section id="setup" class="card">
+      <h2>New Match</h2>
+
+      <label>Your name
+        <input id="nameInput" type="text" maxlength="20" placeholder="Enter your name" autocomplete="off" />
+      </label>
+
+      <label>Game variant
+        <select id="variantSelect">
+          <option value="classic">Classic (Rock, Paper, Scissors)</option>
+          <option value="ls">Lizard-Spock (5 moves)</option>
+        </select>
+      </label>
+      <label>Difficulty
+        <select id="difficultySelect">
+          <option value="easy">Easy (random)</option>
+          <option value="medium">Medium (sometimes counters your habit)</option>
+          <option value="hard">Hard (learns your patterns)</option>
+        </select>
+      </label>
+      <label>Match format
+        <select id="bestOfSelect">
+          <option value="3">Best of 3 (3 rounds)</option>
+          <option value="5">Best of 5 (5 rounds)</option>
+          <option value="7">Best of 7 (7 rounds)</option>
+        </select>
+      </label>
+      <button id="startBtn" class="primary">Start Match</button>
+      <button id="tourBtn" class="secondary">Start Tournament (Best of 5 vs 3 AIs)</button>
+    </section>
+
+    <!-- GAME -->
+    <section id="game" class="card hidden">
+      <div class="scoreboard">
+        <div><span class="label" id="playerLabel">You</span><strong id="scoreMe">0</strong></div>
+        <div class="mid"><span id="roundInfo">Round 1</span><small id="matchInfo"></small></div>
+        <div><span class="label" id="aiLabel">AI</span><strong id="scoreAi">0</strong></div>
+      </div>
+
+      <div class="arena">
+        <div class="hand idle" id="handMe"><span class="emo wave">👋</span></div>
+        <div class="count" id="countText">Choose your move</div>
+        <div class="hand idle" id="handAi"><span class="emo bot">🤖</span></div>
+      </div>
+
+      <div id="resultBanner" class="banner" role="status" aria-live="polite"></div>
+
+      <div class="choices">
+        <button class="choice" data-move="rock"><span>✊</span>Rock <kbd>R</kbd></button>
+        <button class="choice" data-move="paper"><span>✋</span>Paper <kbd>P</kbd></button>
+        <button class="choice" data-move="scissors"><span>✌️</span>Scissors <kbd>S</kbd></button>
+        <button class="choice extra hidden" data-move="lizard"><span>🦎</span>Lizard <kbd>L</kbd></button>
+        <button class="choice extra hidden" data-move="spock"><span>🖖</span>Spock <kbd>K</kbd></button>
+      </div>
+      <p class="hint" id="keyHint">Keyboard: press R / P / S to select, then Enter to confirm.</p>
+
+      <h3>Round log</h3>
+      <ul id="roundLog" class="log"></ul>
+    </section>
+
+    <!-- MATCH END -->
+    <section id="endScreen" class="card hidden">
+      <div id="trophy" class="trophy" aria-hidden="true">🏆</div>
+      <h2 id="winnerText"></h2>
+      <p id="endMsg"></p>
+      <p id="endSummary"></p>
+      <ul id="endLog" class="log"></ul>
+      <button id="againBtn" class="primary">Play Again</button>
+      <button id="cardBtn" class="secondary">Download Result Card</button>
+    </section>
+
+    <!-- STATS -->
+    <section id="stats" class="card hidden">
+      <h2>Statistics</h2>
+      <label>Variant
+        <select id="statsVariant">
+          <option value="classic">Classic</option>
+          <option value="ls">Lizard-Spock</option>
+        </select>
+      </label>
+      <div class="stat-grid" id="statGrid"></div>
+      <h3>Move distribution</h3>
+      <div id="moveBars"></div>
+      <button id="resetStats" class="danger">Reset Stats</button>
+    </section>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
