@@ -8,8 +8,6 @@ Team: YOUR NAME, TEAMMATE NAME
 - Vercel: https://html-project-rps-znqr.vercel.app/
 - GitHub: https://github.com/kalaivani0228/HTML-PROJECT-RPS
 
-![Stats page](assets/images/stats.png)
-
 ## What is in the game
 - 3 levels: Easy, Medium, Hard
 - Best of 3, 5 or 7 rounds
