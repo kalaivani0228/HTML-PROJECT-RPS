@@ -4,9 +4,9 @@ This is our web project. It is a Rock Paper Scissors game against the computer, 
 
 Team: YOUR NAME, TEAMMATE NAME
 
-Netlify: https://YOUR-SITE-NAME.netlify.app
-Vercel: https://YOUR-PROJECT-NAME.vercel.app
-GitHub: https://github.com/YOUR-USERNAME/rps-game
+- Netlify: https://html-project-rps-2v1w.netlify.app
+- Vercel: https://html-project-rps-znqr.vercel.app/
+- GitHub: https://github.com/kalaivani0228/HTML-PROJECT-RPS
 
 ![Stats page](assets/images/stats.png)
 
